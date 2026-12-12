@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nid-rr-check"
+version = "0.1.0"
+description = "Check one saved NID line for a 16-bit preference and a 64-bit node identifier."
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["dns", "nid", "ilnp", "node-identifier", "rfc6742"]
+dependencies = []
+
+[project.scripts]
+nid-rr-check = "nid_rr_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/nid-rr-check"
+Issues = "https://github.com/bde-labs/nid-rr-check/issues"
+
+[tool.setuptools]
+packages = ["nid_rr_check"]
